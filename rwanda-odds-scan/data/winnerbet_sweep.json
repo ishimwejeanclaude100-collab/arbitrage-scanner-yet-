@@ -1,0 +1,14 @@
+{
+ "american-football": {
+  "chars": 6738,
+  "match_rows": 1
+ },
+ "waterpolo": {
+  "chars": 7858,
+  "match_rows": 19
+ },
+ "zoom-football": {
+  "chars": 10963,
+  "match_rows": 41
+ }
+}

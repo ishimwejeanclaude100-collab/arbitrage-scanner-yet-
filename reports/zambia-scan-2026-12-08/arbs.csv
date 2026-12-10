@@ -1,0 +1,32 @@
+category,arb_pct,sport,league,event,starts_at_utc,market,line,books,legs
+flagged,68.06,soccer,AFC Champions League,Al Ahli vs Shabab Al-Ahli Dubai FC,2026-12-08 18:15:00+00:00,h2h_3_way,,betpawa_zm+pinnacle,pinnacle home@5.48 | pinnacle draw@4.67 | betpawa_zm away@5.04
+flagged,41.82,soccer,UEFA Youth League,SSC Napoli U20 vs Club Brugge,2026-12-08 13:00:00+00:00,spreads,0.5,pinnacle+stake,pinnacle home@2.34 | stake away@3.6
+flagged,36.55,soccer,UEFA Youth League,Viking FK vs Feyenoord Rotterdam,2026-12-08 11:00:00+00:00,spreads,1.0,pinnacle+stake,pinnacle home@1.98 | stake away@4.4
+flagged,29.3,soccer,UEFA Youth League,Villarreal CF vs Sabah Masazir U19,2026-12-08 11:00:00+00:00,totals,5.5,betpawa_zm+pinnacle,betpawa_zm over@3.83 | pinnacle under@1.952
+flagged,20.93,soccer,UEFA Youth League,AS Roma U20 vs Sporting Lissabon,2026-12-08 13:00:00+00:00,h2h_3_way,,betpawa_zm+stake,stake home@2.21 | betpawa_zm draw@5.01 | betpawa_zm away@5.72
+flagged,20.25,soccer,UEFA Champions League,Roma vs Sporting,2026-12-08 20:00:00+00:00,spreads,0.0,pinnacle+stake,pinnacle home@1.685 | stake away@4.2
+credible,18.0,soccer,UEFA Champions League SRL,FC Bayern Munich SRL vs SK Slavia Prague SRL,2026-12-08 14:00:00+00:00,spreads,-1.25,onexbet_zm+pinnacle,onexbet_zm home@1.909 | pinnacle away@3.09
+credible,17.6,soccer,UEFA Champions League SRL,FC Bayern Munich SRL vs SK Slavia Prague SRL,2026-12-08 14:00:00+00:00,spreads,-1.0,pinnacle+stake,pinnacle home@1.735 | stake away@3.65
+credible,16.2,soccer,UEFA Champions League SRL,Manchester United FC SRL vs RB Leipzig SRL,2026-12-08 14:00:00+00:00,spreads,-1.75,pinnacle+stake,stake home@3.7 | pinnacle away@1.694
+credible,16.17,soccer,UEFA Champions League SRL,FC Bayern Munich SRL vs SK Slavia Prague SRL,2026-12-08 14:00:00+00:00,spreads,-1.5,onexbet_zm+pinnacle,onexbet_zm home@2.12 | pinnacle away@2.57
+credible,13.13,soccer,UEFA Champions League SRL,FC Bayern Munich SRL vs SK Slavia Prague SRL,2026-12-08 14:00:00+00:00,h2h_3_way,,betpawa_zm+onexbet_zm+p888,onexbet_zm home@1.46 | betpawa_zm draw@8.19 | p888 away@13.0
+credible,13.0,soccer,UEFA Champions League SRL,FC Bayern Munich SRL vs SK Slavia Prague SRL,2026-12-08 14:00:00+00:00,spreads,-0.75,pinnacle+stake,pinnacle home@1.575 | stake away@4.0
+credible,10.84,soccer,UEFA Champions League SRL,FC Bayern Munich SRL vs SK Slavia Prague SRL,2026-12-08 14:00:00+00:00,btts,,betpawa_zm+onexbet_zm,betpawa_zm yes@1.62 | onexbet_zm no@3.51
+flagged,2.99,soccer,UEFA Youth League,Aston Villa vs Paris Saint-Germain FC,2026-12-08 14:00:00+00:00,totals,3.5,betpawa_zm+onexbet_zm,betpawa_zm over@2.18 | onexbet_zm under@1.952
+flagged,2.94,soccer,UEFA Youth League,Aston Villa vs Paris Saint-Germain FC,2026-12-08 14:00:00+00:00,totals,3.75,onexbet_zm+pinnacle,pinnacle over@2.48 | onexbet_zm under@1.76
+flagged,2.85,soccer,UEFA Youth League,Aston Villa vs Paris Saint-Germain FC,2026-12-08 14:00:00+00:00,totals,4.5,betpawa_zm+pinnacle,betpawa_zm over@3.69 | pinnacle under@1.426
+credible,1.21,soccer,CAF Champions League,Mamelodi Sundowns vs Al Ahly,2026-12-09 13:41:13.626954+00:00,totals,2.5,onewin+pinnacle,pinnacle over@1.86 | onewin under@2.22
+credible,1.11,soccer,Italian Serie A,Lazio vs Atalanta,2026-12-08 16:41:13.626954+00:00,h2h_3_way,,onewin+pinnacle,onewin home@2.35 | pinnacle draw@3.7 | pinnacle away@3.41
+credible,1.02,soccer,Spanish La Liga,Barcelona vs Sevilla,2026-12-09 09:41:13.626954+00:00,totals,3.0,p888+pinnacle,p888 over@2.17 | pinnacle under@1.89
+credible,0.86,tennis,ATP Finals,Jannik Sinner vs Carlos Alcaraz,2026-12-08 21:41:13.626954+00:00,h2h,,onewin+pinnacle,pinnacle home@1.61 | onewin away@2.7
+flagged,0.84,soccer,UEFA Youth League,Aston Villa vs Paris Saint-Germain FC,2026-12-08 14:00:00+00:00,btts,,betpawa_zm+onexbet_zm,betpawa_zm yes@1.46 | onexbet_zm no@3.26
+credible,0.7,soccer,Italian Serie A,Lazio vs Atalanta,2026-12-08 16:41:13.626954+00:00,totals,2.5,onewin+pinnacle,pinnacle over@1.85 | onewin under@2.21
+credible,0.66,soccer,Zambia Super League,Red Arrows vs Forest Rangers,2026-12-08 15:41:13.626954+00:00,h2h_3_way,,betpawa_zm+pinnacle,pinnacle home@2.39 | pinnacle draw@3.02 | betpawa_zm away@4.1
+marginal,0.22,basketball,International - Champions League,Rasta Vechta vs Cholet Basket,2026-12-08 18:00:00+00:00,h2h,,betpawa_zm,betpawa_zm home@2.04 | betpawa_zm away@1.97
+flagged,0.21,soccer,UEFA Youth League,Viking FK vs Feyenoord Rotterdam,2026-12-08 11:00:00+00:00,spreads,-0.25,onexbet_zm+pinnacle,onexbet_zm home@2.029 | pinnacle away@1.98
+credible,0.2,soccer,UEFA Champions League SRL,AEK Athens SRL vs Galatasaray SRL,2026-12-08 14:00:00+00:00,totals,3.0,pinnacle+stake,pinnacle over@2.05 | stake under@1.96
+credible,0.19,soccer,UEFA Champions League SRL,AEK Athens SRL vs Galatasaray SRL,2026-12-08 14:00:00+00:00,totals,2.5,onexbet_zm+stake,onexbet_zm over@1.695 | stake under@2.45
+marginal,0.15,basketball,International - Champions League,Igokea Aleksandrovac vs Alba Berlin,2026-12-08 19:00:00+00:00,h2h,,betpawa_zm,betpawa_zm home@2.65 | betpawa_zm away@1.61
+credible,0.15,soccer,Zambia Super League,Green Buffaloes vs Napsa Stars,2026-12-09 09:41:13.626954+00:00,totals,3.0,p888+pinnacle,p888 over@2.17 | pinnacle under@1.86
+marginal,0.07,basketball,Spain - Liga ACB,Club Joventut Badalona vs Valencia Basket,2026-12-08 18:00:00+00:00,h2h,,betpawa_zm,betpawa_zm home@2.7 | betpawa_zm away@1.59
+credible,0.02,basketball,NBA,LA Lakers vs Boston Celtics,2026-12-08 23:41:13.626954+00:00,totals,218.5,betpawa_zm+pinnacle,betpawa_zm over@2.1 | pinnacle under@1.91

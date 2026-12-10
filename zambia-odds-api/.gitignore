@@ -1,0 +1,18 @@
+# Secrets
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Raw research captures (keep parsed snapshots, ignore bulky raw)
+data/research/raw/
+
+# Runtime state (auto-created; may contain issued API keys)
+data/api_keys.json
+data/api_keys.tmp
+data/state/
+.coverage
